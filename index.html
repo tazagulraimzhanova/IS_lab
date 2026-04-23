@@ -17,6 +17,7 @@
                     <li><a href="#roles">Участники</a></li>
                     <li><a href="#functions">Функции</a></li>
                     <li><a href="#contact">Контакты</a></li>
+                    <li><a href="#register">Регистрация</a></li>
                 </ul>
             </nav>
 
@@ -145,6 +146,66 @@
             </p>
         </div>
     </section>
+
+    <section id="register" class="section register-section">
+    <div class="container">
+        <h2>Регистрация заказчика</h2>
+        <p class="register-subtitle">
+            Заполните форму, чтобы оставить заявку на разработку проекта.
+        </p>
+
+        <form class="register-form">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="name">ФИО заказчика</label>
+                    <input type="text" id="name" name="name" placeholder="Введите ваше ФИО">
+                </div>
+
+                <div class="form-group">
+                    <label for="company">Название компании</label>
+                    <input type="text" id="company" name="company" placeholder="Введите название компании">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Электронная почта</label>
+                    <input type="email" id="email" name="email" placeholder="Введите email">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Введите номер телефона">
+                </div>
+
+                <div class="form-group">
+                    <label for="project-type">Тип проекта</label>
+                    <select id="project-type" name="project-type">
+                        <option value="">Другое</option>
+                        <option>Веб-сайт</option>
+                        <option>Мобильное приложение</option>
+                        <option>Информационная система</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="deadline">Желаемый срок выполнения</label>
+                    <input type="text" id="deadline" name="deadline" placeholder="Например: 2 месяца">
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="budget">Предполагаемый бюджет</label>
+                    <input type="text" id="budget" name="budget" placeholder="Например: 300 000 тг">
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="description">Описание проекта</label>
+                    <textarea id="description" name="description" rows="6" placeholder="Опишите, какой проект вам нужен"></textarea>
+                </div>
+            </div>
+
+            <button type="submit" class="btn">Отправить заявку</button>
+        </form>
+    </div>
+</section>
 
     <footer id="contact" class="footer">
         <div class="container">
